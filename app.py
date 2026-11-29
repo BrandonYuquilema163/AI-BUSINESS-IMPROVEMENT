@@ -31,7 +31,7 @@ for line in source.splitlines():
 # Extract DEFAULT_STATE, MONTHLY_FIXTURE, compute_metrics, record_simulation_step
 code_blocks = source.split("# ==============================================================================")
 # Block 2 contains DEFAULT_STATE through record_simulation_step up to init_state()
-logic_part = code_blocks[2].split("init_state()")[0]
+
 exec(logic_part, namespace)
 
 DEFAULT_STATE = namespace["DEFAULT_STATE"]
