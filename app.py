@@ -920,3 +920,4 @@ with open("app.py", "w", encoding="utf-8") as f:
 import py_compile
 py_compile.compile("app.py", doraise=True)
 print("Successfully compiled app.py with zero warnings/errors.")
+
